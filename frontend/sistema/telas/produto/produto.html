@@ -1,0 +1,378 @@
+<section class="pagina-produtos">
+
+    <div class="titulo-pagina">
+        <div>
+            <h1>Produtos</h1>
+            <p>Consulta e gerenciamento de produtos</p>
+        </div>
+    </div>
+
+    <section class="pagina-produtos">
+
+        <div class="titulo-pagina">
+            <div>
+                <h1>Produtos</h1>
+                <p>Consulta e gerenciamento de produtos</p>
+            </div>
+        </div>
+
+        <div class="cabecalho-produtos">
+
+           <div class="pesquisa-produtos-container">
+
+            <div class="pesquisa-produtos">
+                <i data-feather="search"></i>
+                <input
+                    type="search"
+                    id="pesquisa-produtos"
+                    placeholder="Buscar produto por referência..."
+                    autocomplete="off"
+                >
+            </div>
+
+            <div
+                id="lista-sugestoes-produtos"
+                class="lista-sugestoes-produtos"
+                hidden>
+            </div>
+
+        </div>
+
+            <button type="button" id="botao-cadastro-produto" class="btn-cadastro">
+                <i data-feather="edit-3"></i>
+                Cadastrar Produto
+            </button>
+
+        </div>
+
+        <section class="painel-produto">
+
+            <!-- IDENTIFICAÇÃO DO PRODUTO -->
+            <div class="produto-identificacao">
+
+                <!-- IMAGENS -->
+                <div class="produto-carrossel">
+
+                    <div class="produto-carrossel-cabecalho">
+                        <h2 id="produto-titulo-referencia">—</h2>
+                        <button
+                            type="button"
+                            id="botao-editar-produto"
+                            class="btn-editar-produto">
+                            <i data-feather="edit-2"></i>
+                            Editar produto
+                        </button>
+                    </div>
+
+                    <div class="produto-imagem-container">
+
+                        <button
+                            type="button"
+                            class="produto-imagem-seta"
+                            id="produto-imagem-anterior"
+                            aria-label="Imagem anterior"
+                            disabled
+                        >
+                            <i data-feather="chevron-left"></i>
+                        </button>
+
+                        <div class="produto-imagem-visual" id="produto-imagem-visual">
+                            <i data-feather="image"></i>
+                            <span>Nenhuma imagem disponível</span>
+                        </div>
+
+                        <button
+                            type="button"
+                            class="produto-imagem-seta"
+                            id="produto-imagem-proxima"
+                            aria-label="Próxima imagem"
+                            disabled
+                        >
+                            <i data-feather="chevron-right"></i>
+                        </button>
+
+                    </div>
+
+                    <div
+                        class="produto-imagem-indicadores"
+                        id="produto-imagem-indicadores">
+                    </div>
+
+                    <!-- BANDEIRAS -->
+                    <div
+                        class="produto-bandeiras"
+                        id="produto-bandeiras"
+                        aria-label="Países do produto">
+                    </div>
+
+                   
+                    <!-- DADOS TÉCNICOS -->
+                    <div class="produto-dados-tecnicos">
+
+                        <!-- DIMENSÕES DINÂMICAS -->
+                        <div
+                            class="produto-dimensoes"
+                            id="produto-dimensoes">
+                        </div>
+
+                        <!-- SEGUNDA LINHA -->
+                        <div
+                            class="produto-dado-tecnico"
+                            id="produto-dado-rosca"
+                            hidden>
+                            <span>Rosca</span>
+                            <strong id="produto-rosca">—</strong>
+                        </div>
+
+                        <!-- EAN-13 -->
+                        <div class="produto-dado-tecnico" id="produto-dado-ean13" hidden>
+                            <span>EAN-13</span>
+                            <strong id="produto-ean13">—</strong>
+                        </div>
+
+                        <div
+                            class="produto-dado-tecnico"
+                            id="produto-dado-peso"
+                            hidden>
+                            <span>Peso</span>
+                            <strong id="produto-peso">—</strong>
+                        </div>
+
+                        <!-- OBSERVAÇÕES -->
+                        <div
+                            class="produto-dado-tecnico produto-dado-observacoes"
+                            id="produto-dado-observacoes"
+                            hidden>
+                            <span>Observações</span>
+                            <strong id="produto-observacoes">—</strong>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- APLICAÇÕES -->
+            <div class="produto-aplicacoes">
+
+                <div class="produto-bloco-cabecalho">
+                    <div class="produto-aplicacoes-titulo">
+                        <span id="produto-tipo-aplicacao"></span>
+                    </div>
+                    <span id="produto-total-aplicacoes">0</span>
+                </div>
+
+                <div class="produto-tabela-container">
+                    <table class="tabela-produto-aplicacoes">
+                        <thead>
+                            <tr>
+                                <th>Montadora</th>
+                                <th>Aplicação</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="corpo-produto-aplicacoes">
+                            <tr>
+                                <td colspan="2" class="tabela-vazia">
+                                    Selecione um produto
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+            </div>
+
+            <!-- CONVERSÕES -->
+            <div class="produto-conversoes">
+
+                <div class="produto-bloco-cabecalho">
+                    <h2>Conversões</h2>
+                    <span id="produto-total-conversoes">0</span>
+                </div>
+
+                <div class="produto-tabela-container">
+                    <table class="tabela-produto-conversoes">
+                        <thead>
+                            <tr>
+                                <th>Unidade</th>
+                                <th>Fator</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="corpo-produto-conversoes">
+                            <tr>
+                                <td colspan="2" class="tabela-vazia">
+                                    Selecione um produto
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODAL DE CADASTRO DE PRODUTO -->
+        <div id="modal-cadastro-produto" aria-hidden="true">
+            <section class="modal" role="dialog" aria-modal="true"
+                aria-labelledby="modal-cadastro-produto-identificacao">
+                <header class="modal-cabecalho">
+                    <div>
+                        <h2 id="modal-cadastro-produto-identificacao">Cadastro de produto</h2>
+                    </div>
+                    <button
+                        type="button" 
+                        id="botao-fechar-modal-cadastro-produto"    
+                        aria-label="Fechar">
+                        <i data-feather="x"></i>
+                    </button>
+                </header>
+
+                <div class="modal-conteudo">
+
+                    <section class="secao">
+                    <div class="grupo-identificacao">
+                        <div class="campo campo-referencia">
+                        <label for="referencia">Referência</label>
+                        <input id="referencia" type="text" maxlength="15" placeholder="Ex.: ABC123">
+                        </div>
+
+                        <div class="campo">
+                            <label for="cadastro-aplicacao-tipo">Tipo</label>
+                            <input type="text" id="cadastro-aplicacao-tipo">
+                        </div>
+                        
+                        <div class="campo">
+                            <label for="cadastro-aplicacao-linha">Linha</label>
+                            <input type="text" id="cadastro-aplicacao-linha">
+                        </div>
+                    </div>
+                    </section>
+
+                    <fieldset class="grupo-aplicacoes">
+                    <legend>Aplicações</legend>
+                    
+                    <section class="grupo-aplicacao">
+                        <div class="campo">
+                            <label for="cadastro-aplicacao-montadora">Montadora</label>
+                            <input type="text" id="cadastro-aplicacao-montadora">
+                        </div>
+
+                        <div class="campo">
+                            <label for="cadastro-aplicacao-descricao">Descrição</label>
+                            <input type="text" id="cadastro-aplicacao-descricao">
+                        </div>
+
+                        <div class="campo">
+                            <label for="cadastro-aplicacao-motor">Motor</label>
+                            <input type="text" id="cadastro-aplicacao-motor">
+                        </div>
+
+                        <div class="campo">
+                            <label for="cadastro-aplicacao-ano">Ano</label>
+                            <input type="text" id="cadastro-aplicacao-ano">
+                        </div>
+
+                        <div class="campo">
+                            <label for="cadastro-aplicacao-pais">País</label>
+                            <input type="text" id="cadastro-aplicacao-pais">
+                        </div>
+                        
+                        <div class="campo">
+                            <button class="btn-adicionar" type="button" id="botao-adicionar-aplicacao">
+                                Adicionar aplicação
+                            </button>
+                        </div>
+                    </section>
+
+                    <section class="secao">
+                        <div class="tabela-wrapper">
+                        <table>
+                            <thead>
+                            <tr>
+                                <th class="coluna-acao">Editar</th>
+                                <th>Montadora</th>
+                                <th>Descrição</th>
+                                <th>Motor</th>
+                                <th>Ano</th>
+                                <th>País</th>
+                            </thead>
+                            <tbody id="corpo-aplicacoes-cadastro">
+                                <tr>
+                                    <td colspan="6" class="tabela-vazia">
+                                        Nenhuma aplicação adicionada
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                        </div>
+                    </section>
+                    </fieldset>
+                    
+                    <div class="layout-inferior">
+                        <fieldset class="grupo-conversoes">
+                            <legend>Conversões</legend>
+                            <div class="layout-conversoes">
+
+                                <section class="campos-conversao">
+                                    <div class="campo">
+                                        <label for="cadastro-conversao">Conversão</label>
+                                        <input type="text" id="cadastro-conversao">
+                                    </div>
+
+                                    <div class="campo">
+                                        <label for="cadastro-conversao-codigo">Código</label>
+                                        <input type="text" id="cadastro-conversao-codigo">
+                                    </div>
+
+                                    <div class="campo">
+                                        <button class="btn-adicionar" type="button" id="botao-adicionar-conversao">
+                                        Adicionar conversão
+                                        </button>
+                                    </div>
+                                </section>
+
+                                <section class="tabela-conversoes">
+                                    <div class="tabela-wrapper">
+                                        <table>
+                                            <thead>
+                                            <tr>
+                                                <th class="coluna-acao">Editar</th>
+                                                <th>Conversão</th>
+                                                <th>Código</th>
+                                            </tr>
+                                            </thead>
+                                            <tbody id="corpo-conversoes-cadastro">
+                                                <tr>
+                                                    <td colspan="9" class="tabela-vazia">
+                                                        Nenhuma conversão adicionada
+                                                    </td>
+                                                </tr>
+                                            </tbody>
+                                        </table>
+                                    </div>
+                                </section>
+                        
+                            </div>
+                        </fieldset>
+                    
+                        <section class="secao">
+                            <div class="campo campo-observacoes">
+                            <label for="observacoes">Observações</label>
+                            <textarea id="observacoes"  placeholder="Observações da referência"></textarea>
+                            </div>
+                        </section>
+                    </div>
+            
+                </div>
+
+                <footer class="modal-rodape">
+                    <button class="btn-cancelar" id="cancelar-modal" type="button">Cancelar</button>
+                    <button class="btn-salvar" type="button">Salvar tudo</button>
+                </footer>
+            </section>
+        </div>
+
+    </section>
+
+</section>

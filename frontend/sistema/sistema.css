@@ -1,0 +1,6 @@
+/* WIMA - ponto único de entrada dos estilos do sistema. */
+@import url("./core/base.css");
+
+@import url("./telas/embalagem/embalagens.css");
+@import url("./telas/produto/produto.css");
+@import url("./telas/pedido/pedido.css");

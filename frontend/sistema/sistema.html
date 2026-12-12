@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>WIMA - Sistema Principal</title>
+
+    <link rel="stylesheet" href="/sistema/sistema.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js" defer></script>
+    <!-- Núcleo compartilhado: utilitários primeiro, módulos depois e navegação por último. -->
+
+    <script src="/sistema/core/utilitarios.js" defer></script>
+    <script src="/sistema/core/navegacao.js" defer></script>
+    
+</head>
+<body>
+    <header id="navbar">
+        <div class="logo">WIMA</div>
+        <div class="navbar-acoes">
+            <span class="usuario-info">Sistema de produção</span>
+            <button type="button" id="alternar-tema" class="botao-tema"
+                    aria-label="Ativar modo escuro" title="Ativar modo escuro">
+                <i data-feather="moon"></i>
+            </button>
+        </div>
+    </header>
+
+    <div class="estrutura">
+        <aside id="menu-lateral">
+            <nav class="navbar" aria-label="Menu principal">
+                <ul class="navbar__menu">
+                    <li class="navbar__item ativo">
+                        <button type="button" class="navbar__link" data-tela="inicio" aria-current="page">
+                            <i data-feather="home"></i><span>Início</span>
+                        </button>
+                    </li>
+                     <li class="navbar__item">
+                        <button type="button" class="navbar__link" data-tela="cadastro">
+                            <div class="menu-item">
+                                <img src="/assets/engine.svg" class="menu-icon" alt=""><span>Produto</span>
+                            </div>
+                        </button>
+                    </li>
+                    <li class="navbar__item">
+                        <button type="button" class="navbar__link" data-tela="embalagens">
+                            <div class="menu-item">
+                                <img src="/assets/package.svg" class="menu-icon" alt=""></div><span>Embalagens</span>
+                        </button>
+                    </li>                   
+                    <li class="navbar__item">
+                        <button type="button" class="navbar__link" data-tela="pedidos">
+                            <i data-feather="shopping-cart"></i><span>Pedidos</span>
+                        </button>
+                    </li>
+                    <li class="navbar__item">
+                        <button type="button" class="navbar__link" data-tela="aplicacoes">
+                            <i data-feather="layers"></i><span>Aplicações</span>
+                        </button>
+                    </li>
+                    <li class="navbar__item">
+                        <button type="button" class="navbar__link" data-tela="acompanhamento">
+                            <i data-feather="activity"></i><span>Acompanhamento</span>
+                        </button>
+                    </li>
+                </ul>
+            </nav>
+        </aside>
+
+        <main id="conteudo-principal" tabindex="-1">
+            <section class="tela-inicial">
+                <h1>Bem-vindo ao WIMA</h1>
+                <p>Selecione uma opção no menu lateral.</p>
+            </section>
+        </main>
+    </div>
+
+    <footer class="rodape-sistema">
+        <span>WIMA</span>
+    </footer>
+</body>
+</html>

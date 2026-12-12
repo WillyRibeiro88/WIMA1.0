@@ -1,0 +1,1142 @@
+/* PAINEL PRINCIPAL */
+.painel-produto {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr 1fr;
+    gap: 20px;
+
+    background: var(--cor-painel);
+    border: 1px solid var(--cor-borda);
+    border-radius: 12px;
+    padding: 18px;
+
+    box-shadow: 0 2px 12px rgba(0,0,0,.04);
+    align-items: stretch;
+    min-width: 0;
+}
+
+/* IDENTIFICAÇÃO */
+.produto-identificacao {
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+/* APLICAÇÕES E CONVERSÕES */
+.produto-aplicacoes,
+.produto-conversoes {
+    min-width: 0;
+}
+
+
+/* ==========================================
+   TELA PRODUTOS
+========================================== */
+
+.pagina-produtos {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    min-width: 0;
+    min-height: calc(100vh - 155px);
+}
+
+/* ==========================================
+   CABEÇALHO E BUSCA
+========================================== */
+
+.titulo-pagina h1 {
+    font-size: 25px;
+    margin-bottom: 5px;
+}
+
+.cabecalho-produtos {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.pesquisa-produtos {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    width: 360px;
+    max-width: 100%;
+    padding: 9px 12px;
+    background: #f5f6f8;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+}
+
+.pesquisa-produtos svg {
+    width: 17px;
+    height: 17px;
+    color: #858b98;
+    flex-shrink: 0;
+}
+
+.pesquisa-produtos input {
+    width: 100%;
+    min-width: 0;
+    border: 0;
+    outline: 0;
+    background: transparent;
+    font-size: 12px;
+    color: #333;
+}
+
+#botao-cadastro-produto {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 10px 16px;
+    border: 0;
+    border-radius: 8px;
+    background: var(--cor-principal);
+    color: #fff;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+#botao-cadastro-produto:disabled {
+    opacity: .45;
+    cursor: not-allowed;
+}
+
+/* ==========================================
+   PAINEL PRINCIPAL
+========================================== */
+
+.painel-produto {
+    display: grid;
+    grid-template-columns: minmax(280px, 1.2fr) minmax(280px, 1.3fr) minmax(180px, .8fr);
+    gap: 20px;
+
+    min-width: 0;
+    padding: 18px;
+
+    background: var(--cor-painel);
+    border: 1px solid var(--cor-borda);
+    border-radius: 12px;
+
+    box-shadow: 0 2px 12px rgba(0,0,0,.04);
+    align-items: stretch;
+}
+
+/* ==========================================
+   IDENTIFICAÇÃO
+========================================== */
+
+.produto-identificacao {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    min-width: 0;
+}
+
+/* Carrossel */
+
+.produto-carrossel {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    min-width: 0;
+}
+
+.produto-carrossel-cabecalho {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.btn-editar-produto {
+    display: none;
+    align-items: center;
+    gap: 7px;
+    padding: 8px 12px;
+    border: 1px solid var(--cor-borda);
+    border-radius: 6px;
+    background: var(--cor-painel);
+    color: var(--cor-texto);
+    cursor: pointer;
+}
+
+.btn-editar-produto svg {
+    width: 16px;
+    height: 16px;
+}
+
+.produto-carrossel h2,
+.produto-informacoes h2,
+.produto-bloco-cabecalho h2 {
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--cor-texto);
+}
+
+.produto-imagem-container {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    min-width: 0;
+}
+
+.produto-imagem-visual {
+    display: flex;
+    flex: 1;
+    min-width: 0;
+    min-height: 180px;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    background: var(--cor-fundo);
+    border: 1px dashed var(--cor-borda);
+    border-radius: 9px;
+    color: var(--cor-texto-secundario);
+}
+
+.produto-imagem-visual svg {
+    width: 35px;
+    height: 35px;
+}
+
+.produto-imagem-visual span {
+    font-size: 12px;
+}
+
+.produto-imagem-seta {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 28px;
+    height: 28px;
+    flex-shrink: 0;
+
+    border: 0;
+    border-radius: 7px;
+    background: var(--cor-fundo);
+    color: var(--cor-texto);
+    cursor: pointer;
+}
+
+.produto-imagem-seta:disabled {
+    opacity: .3;
+    cursor: default;
+}
+
+.produto-imagem-seta svg {
+    width: 17px;
+    height: 17px;
+}
+
+.produto-imagem-indicadores {
+    display: flex;
+    justify-content: center;
+    gap: 6px;
+}
+
+/* Informações */
+
+.produto-informacoes {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    min-width: 0;
+}
+
+.produto-informacoes-conteudo {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px 12px;
+}
+
+.produto-info-item {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    min-width: 0;
+}
+
+.produto-info-item span {
+    font-size: 11px;
+    color: var(--cor-texto-secundario);
+}
+
+.produto-info-item strong {
+    font-size: 12px;
+    color: var(--cor-texto);
+    overflow-wrap: anywhere;
+}
+
+/* ==========================================
+   APLICAÇÕES E CONVERSÕES
+========================================== */
+
+.produto-aplicacoes,
+.produto-conversoes {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    min-width: 0;
+    height: 100%;
+}
+
+.produto-aplicacoes {
+    border-left: 1px solid var(--cor-borda);
+    padding-left: 18px;
+}
+
+.produto-conversoes {
+    border-left: 1px solid var(--cor-borda);
+    padding-left: 18px;
+}
+
+.produto-bloco-cabecalho {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--cor-borda);
+}
+
+.produto-bloco-cabecalho span {
+    font-size: 11px;
+    color: var(--cor-texto-secundario);
+}
+
+/* TABELAS */
+.produto-tabela-container {
+    width: 100%;
+    min-width: 0;
+    height: 350px;
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+.tabela-produto-aplicacoes,
+.tabela-produto-conversoes {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    table-layout: fixed;
+}
+
+.tabela-produto-aplicacoes th,
+.tabela-produto-conversoes th {
+    position: sticky;
+    top: 0;
+    z-index: 2;
+
+    padding: 9px;
+    background: #f5f6f8;
+    color: #656b76;
+    font-size: 11px;
+    font-weight: 600;
+    text-align: left;
+}
+
+.tabela-produto-aplicacoes td,
+.tabela-produto-conversoes td {
+    padding: 9px;
+    border-bottom: 1px solid var(--cor-borda);
+    color: var(--cor-texto);
+    font-size: 11px;
+    overflow-wrap: anywhere;
+}
+
+.tabela-produto-aplicacoes th:first-child,
+.tabela-produto-aplicacoes td:first-child {
+    width: 24%;
+}
+
+/* ==========================================
+   TEMA ESCURO
+========================================== */
+
+.tema-escuro .pesquisa-produtos {
+    background: var(--cor-fundo);
+    border-color: var(--cor-borda);
+}
+
+.tema-escuro .pesquisa-produtos input {
+    color: var(--cor-texto);
+}
+
+.tema-escuro .pesquisa-produtos input::placeholder,
+.tema-escuro .pesquisa-produtos svg {
+    color: var(--cor-texto-secundario);
+}
+
+.tema-escuro .produto-carrossel-cabecalho,
+.tema-escuro .produto-informacoes-cabecalho {
+    border-color: var(--cor-borda);
+}
+
+.tema-escuro .tabela-produto-aplicacoes th,
+.tema-escuro .tabela-produto-conversoes th {
+    background: var(--cor-campo);
+    color: var(--cor-texto);
+}
+
+/* ==========================================
+   RESPONSIVIDADE
+========================================== */
+
+@media (max-width: 1100px) {
+    .painel-produto {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    }
+
+    .produto-identificacao {
+        grid-column: 1 / -1;
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+        gap: 20px;
+    }
+
+    .produto-aplicacoes {
+        border-left: 0;
+        padding-left: 0;
+    }
+}
+
+@media (max-width: 650px) {
+    .cabecalho-produtos {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .pesquisa-produtos {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .painel-produto {
+        grid-template-columns: 1fr;
+    }
+
+    .produto-identificacao {
+        grid-column: auto;
+        grid-template-columns: 1fr;
+    }
+
+    .produto-aplicacoes,
+    .produto-conversoes {
+        border-left: 0;
+        border-top: 1px solid var(--cor-borda);
+        padding: 18px 0 0;
+    }
+
+    .produto-informacoes-conteudo {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* BANDEIRAS DOS PAÍSES */
+.produto-bandeiras {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    min-height: 24px;
+}
+
+.produto-bandeiras img {
+    width: 28px;
+    height: 19px;
+    object-fit: cover;
+    border-radius: 3px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, .18);
+}
+
+/* DADOS TÉCNICOS */
+.produto-dados-tecnicos {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px 14px;
+    margin-top: 14px;
+    min-width: 0;
+}
+
+.produto-dado-tecnico {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    min-width: 0;
+}
+
+.produto-dado-tecnico span {
+    color: var(--cor-texto-secundario, #777);
+    font-size: 12px;
+}
+
+.produto-dado-tecnico strong {
+    color: var(--cor-texto);
+    font-size: 13px;
+    font-weight: 600;
+    overflow-wrap: anywhere;
+}
+
+/* OBSERVAÇÕES OCUPAM AS TRÊS COLUNAS */
+.produto-dado-observacoes {
+    grid-column: 1 / -1;
+}
+
+/* GARANTE QUE CAMPOS OCULTOS NÃO APAREÇAM */
+.produto-dados-tecnicos [hidden] {
+    display: none !important;
+}
+
+/* IMAGEM UM POUCO MAIS ALTA */
+.produto-imagem-visual {
+    min-height: 220px;
+}
+
+.pesquisa-produtos-container {
+    position: relative;
+    flex: 1;
+    min-width: 0;
+}
+
+.lista-sugestoes-produtos {
+    position: absolute;
+    top: calc(100% + 4px);
+    left: 0;
+    right: 0;
+    z-index: 100;
+    background: var(--cor-painel);
+    border: 1px solid var(--cor-borda);
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+    max-height: 240px;
+    overflow-y: auto;
+}
+
+.sugestao-produto {
+    padding: 10px 12px;
+    cursor: pointer;
+    color: var(--cor-texto);
+    font-size: 13px;
+}
+
+.sugestao-produto:hover {
+    background: var(--cor-hover);
+}
+
+/* DIMENSÕES - PRIMEIRA LINHA COMPLETA */
+.produto-dimensoes {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px 14px;
+    min-width: 0;
+}
+.produto-aplicacoes-titulo {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.produto-aplicacoes-titulo #produto-tipo-aplicacao {
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--cor-texto);
+}
+
+.tabela-produto-aplicacoes th:first-child {
+    cursor: pointer;
+    user-select: none;
+}
+
+.tabela-produto-aplicacoes th:first-child:hover {
+    color: var(--cor-principal);
+}
+
+/* Largura das colunas de Conversões */
+.tabela-produto-conversoes th:first-child,
+.tabela-produto-conversoes td:first-child {
+    width: 4cqb;
+}
+
+.tabela-produto-conversoes th:last-child,
+.tabela-produto-conversoes td:last-child {
+    width: 60%;
+}
+
+.btn-cadastro,
+.btn-salvar-produto {
+    border: 1px solid var(--cor-principal);
+    color: #000;
+    background-color: var(--cor-principal);
+    box-shadow: 0 0 40px 40px var(--cor-principal) inset;
+    transition: all 150ms ease-in-out;
+
+    &:hover {
+        background-color: transparent !important;
+        color: var(--cor-principal);
+        box-shadow: 0 0 0 0 transparent inset,
+                    0 0 10px 4px var(--cor-principal);
+        color: #fa0404 !important;
+    }
+}
+
+/* =========================================
+   MODAL CADASTRO DE PRODUTO
+========================================= */
+
+/* OVERLAY */
+#modal-cadastro-produto {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+
+    display: none;
+    align-items: center;
+    justify-content: center;
+
+    padding: 18px;
+
+    background: rgba(0, 0, 0, .65);
+    backdrop-filter: blur(3px);
+    -webkit-backdrop-filter: blur(3px);
+
+    box-sizing: border-box;
+}
+
+#modal-cadastro-produto.aberto {
+    display: flex;
+}
+
+/* ANIMAÇÃO ORIGINAL DO WIMA */
+#modal-cadastro-produto.unfolding-embalagem {
+    animation: unfoldingEmbalagemIn .8s forwards;
+}
+
+#modal-cadastro-produto.unfolding-embalagem .modal {
+    transform: scale(0);
+    animation: zoomEmbalagemIn .4s .6s forwards;
+}
+
+#modal-cadastro-produto.unfolding-embalagem.fechando {
+    animation: unfoldingEmbalagemOut .8s .2s forwards;
+}
+
+#modal-cadastro-produto.unfolding-embalagem.fechando .modal {
+    animation: zoomEmbalagemOut .4s forwards;
+}
+
+/* ESTRUTURA PRINCIPAL */
+#modal-cadastro-produto .modal {
+    display: flex;
+    flex-direction: column;
+
+    width: min(850px, 97vw);
+    max-height: 94vh;
+    min-width: 0;
+
+    overflow: hidden;
+
+    background: var(--cor-painel);
+    color: var(--cor-texto);
+
+    border: 1px solid var(--cor-borda);
+    border-radius: 12px;
+
+    box-shadow: 0 15px 50px rgba(0, 0, 0, .3);
+
+    box-sizing: border-box;
+}
+
+/* =========================================
+   CABEÇALHO
+========================================= */
+
+#modal-cadastro-produto .modal-cabecalho {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 15px;
+    min-height: 58px;
+    padding: 0 22px;
+
+    background: var(--cor-painel);
+    border-bottom: 1px solid var(--cor-borda);
+}
+
+#modal-cadastro-produto .modal-cabecalho h2 {
+    margin: 0;
+    color: var(--cor-texto);
+    font-size: 17px;
+    font-weight: 700;
+}
+
+#modal-cadastro-produto #botao-fechar-modal-cadastro-produto {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 32px;
+    height: 32px;
+    padding: 0;
+
+    border: 0;
+    border-radius: 6px;
+
+    background: transparent;
+    color: var(--cor-texto);
+
+    cursor: pointer;
+}
+
+#modal-cadastro-produto #botao-fechar-modal-cadastro-produto:hover {
+    background: var(--cor-principal);
+    color: #fff;
+}
+
+#modal-cadastro-produto #botao-fechar-modal-cadastro-produto svg {
+    width: 19px;
+    height: 19px;
+}
+
+/* =========================================
+   CONTEÚDO
+========================================= */
+
+#modal-cadastro-produto .modal-conteudo {
+    display: flex;
+    flex-direction: column;
+
+    gap: 16px;
+    min-height: 0;
+    padding: 20px;
+
+    overflow-y: auto;
+    overflow-x: hidden;
+
+    box-sizing: border-box;
+}
+
+/* =========================================
+   IDENTIFICAÇÃO
+========================================= */
+
+#modal-cadastro-produto .grupo-identificacao {
+    display: grid;
+    grid-template-columns: minmax(150px, 1fr) minmax(150px, 1fr) minmax(150px, 1fr);
+    gap: 12px;
+
+    min-width: 0;
+}
+
+#modal-cadastro-produto .campo-referencia {
+    max-width: 220px;
+}
+
+/* =========================================
+   GRUPOS E SEÇÕES
+========================================= */
+
+#modal-cadastro-produto .secao,
+#modal-cadastro-produto .grupo-aplicacoes,
+#modal-cadastro-produto .grupo-conversoes {
+    min-width: 0;
+    box-sizing: border-box;
+}
+
+#modal-cadastro-produto .grupo-aplicacoes,
+#modal-cadastro-produto .grupo-conversoes {
+    margin: 0;
+    padding: 16px;
+
+    border: 1px solid var(--cor-borda);
+    border-radius: 8px;
+
+    background: var(--cor-painel);
+}
+
+#modal-cadastro-produto .grupo-aplicacoes legend,
+#modal-cadastro-produto .grupo-conversoes legend {
+    padding: 0 8px;
+
+    color: var(--cor-texto);
+    font-size: 14px;
+    font-weight: 700;
+}
+
+/* =========================================
+   CAMPOS
+========================================= */
+
+#modal-cadastro-produto .campo {
+    display: flex;
+    flex-direction: column;
+
+    gap: 6px;
+    min-width: 0;
+}
+
+#modal-cadastro-produto .campo label {
+    color: var(--cor-texto);
+    font-size: 11px;
+    font-weight: 600;
+}
+
+#modal-cadastro-produto .campo input,
+#modal-cadastro-produto .campo select,
+#modal-cadastro-produto .campo textarea {
+    width: 100%;
+    min-width: 0;
+    min-height: 36px;
+
+    padding: 8px 10px;
+
+    border: 1px solid var(--cor-borda);
+    border-radius: 6px;
+
+    outline: none;
+
+    background: var(--cor-fundo);
+    color: var(--cor-texto);
+
+    font-family: inherit;
+    font-size: 12px;
+
+    box-sizing: border-box;
+}
+
+#modal-cadastro-produto .campo input:focus,
+#modal-cadastro-produto .campo select:focus,
+#modal-cadastro-produto .campo textarea:focus {
+    border-color: var(--cor-principal);
+    box-shadow: 0 0 0 2px color-mix(in srgb, var(--cor-principal) 16%, transparent);
+}
+
+#modal-cadastro-produto .campo textarea {
+    line-height: 1.5;
+    resize: none;
+}
+
+/* =========================================
+   APLICAÇÕES
+========================================= */
+
+#modal-cadastro-produto .grupo-aplicacao {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    gap: 12px;
+    min-width: 0;
+}
+
+#modal-cadastro-produto .grupo-aplicacao .campo:has(.btn-adicionar) {
+    display: flex;
+    align-items: flex-end;
+}
+
+#modal-cadastro-produto .grupo-aplicacao .btn-adicionar {
+    width: 100%;
+    min-height: 36px;
+    margin-top: auto;
+}
+
+/* =========================================
+   CONVERSÕES
+========================================= */
+
+#modal-cadastro-produto .layout-inferior {
+    display: grid;
+    grid-template-columns: minmax(0, 3fr) minmax(220px, 1fr);
+
+    gap: 16px;
+    align-items: stretch;
+    min-width: 0;
+}
+
+#modal-cadastro-produto .layout-conversoes {
+    display: grid;
+    grid-template-columns: 200px minmax(0, 1fr);
+
+    gap: 16px;
+    width: 100%;
+    align-items: stretch;
+    min-width: 0;
+}
+
+#modal-cadastro-produto .campos-conversao {
+    display: flex;
+    flex-direction: column;
+
+    gap: 12px;
+    min-width: 0;
+}
+
+#modal-cadastro-produto .campos-conversao .campo:last-child {
+    margin-top: auto;
+}
+
+#modal-cadastro-produto .tabela-conversoes {
+    display: flex;
+    min-width: 0;
+}
+
+#modal-cadastro-produto .tabela-conversoes .tabela-wrapper {
+    flex: 1;
+    width: 100%;
+    min-width: 0;
+}
+
+/* =========================================
+   OBSERVAÇÕES
+========================================= */
+
+#modal-cadastro-produto .campo-observacoes {
+    display: flex;
+    flex-direction: column;
+
+    height: 100%;
+}
+
+#modal-cadastro-produto .campo-observacoes textarea {
+    flex: 1;
+    min-height: 150px;
+    width: 100%;
+}
+
+/* =========================================
+   BOTÕES
+========================================= */
+
+#modal-cadastro-produto .btn-adicionar,
+#modal-cadastro-produto .btn-salvar {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    min-height: 38px;
+    padding: 8px 14px;
+
+    border: 1px solid var(--cor-principal);
+    border-radius: 6px;
+
+    background: var(--cor-principal);
+    color: #fff;
+
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 600;
+
+    white-space: nowrap;
+    cursor: pointer;
+
+    transition: filter .15s ease;
+}
+
+#modal-cadastro-produto .btn-adicionar:hover,
+#modal-cadastro-produto .btn-salvar:hover {
+    filter: brightness(1.12);
+}
+
+#modal-cadastro-produto .btn-cancelar {
+    min-height: 38px;
+    padding: 8px 14px;
+
+    border: 1px solid var(--cor-borda);
+    border-radius: 6px;
+
+    background: var(--cor-fundo);
+    color: var(--cor-texto);
+
+    font-family: inherit;
+    font-size: 12px;
+
+    cursor: pointer;
+}
+
+#modal-cadastro-produto .btn-cancelar:hover {
+    background: var(--cor-hover);
+}
+.botao-remover-conversao,
+.botao-remover-cadastro {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    border: none;
+    border-radius: 6px;
+    background: transparent;
+    color: var(--cor-texto-secundario);
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.botao-remover-conversao:hover,
+.botao-remover-cadastro:hover {
+    background: var(--cor-hover);
+    color: var(--cor-principal);
+}
+
+.botao-remover-conversao svg,
+.botao-remover-cadastro svg {
+    width: 16px;
+    height: 16px;
+}
+
+.produto-acoes {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 12px;
+}
+
+.btn-editar-produto {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 9px 16px;
+    border: 1px solid var(--cor-borda);
+    border-radius: 6px;
+    background: var(--cor-painel);
+    color: var(--cor-texto);
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+/* =========================================
+   TABELAS
+========================================= */
+
+#modal-cadastro-produto .tabela-wrapper {
+    width: 100%;
+    min-width: 0;
+
+    margin-top: 16px;
+
+    overflow-x: auto;
+
+    border: 1px solid var(--cor-borda);
+    border-radius: 6px;
+}
+
+#modal-cadastro-produto .tabela-wrapper table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 12px;
+}
+
+#modal-cadastro-produto .tabela-wrapper th,
+#modal-cadastro-produto .tabela-wrapper td {
+    padding: 10px 12px;
+
+    border-bottom: 1px solid var(--cor-borda);
+
+    color: var(--cor-texto);
+    text-align: left;
+    vertical-align: middle;
+
+    white-space: nowrap;
+}
+
+#modal-cadastro-produto .tabela-wrapper th {
+    background: var(--cor-campo, var(--cor-fundo));
+    font-weight: 600;
+}
+
+#modal-cadastro-produto .tabela-wrapper tbody tr:hover {
+    background: var(--cor-hover);
+}
+
+#modal-cadastro-produto .tabela-wrapper tbody tr:last-child td {
+    border-bottom: 0;
+}
+
+#modal-cadastro-produto .tabela-wrapper .tabela-vazia {
+    padding: 18px;
+    color: var(--cor-texto-secundario);
+    text-align: center;
+    white-space: normal;
+}
+
+#modal-cadastro-produto .coluna-acao {
+    width: 60px;
+    text-align: center;
+}
+
+/* =========================================
+   RODAPÉ
+========================================= */
+
+#modal-cadastro-produto .modal-rodape {
+    display: flex;
+    justify-content: flex-end;
+
+    gap: 10px;
+    padding: 16px 24px;
+
+    border-top: 1px solid var(--cor-borda);
+    background: var(--cor-painel);
+}
+
+/* =========================================
+   RESPONSIVIDADE
+========================================= */
+
+@media (max-width: 1000px) {
+    #modal-cadastro-produto .grupo-aplicacao {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    #modal-cadastro-produto .layout-inferior {
+        grid-template-columns: minmax(0, 1fr) minmax(200px, .8fr);
+    }
+}
+
+@media (max-width: 760px) {
+    #modal-cadastro-produto {
+        padding: 8px;
+    }
+
+    #modal-cadastro-produto .modal {
+        width: 100%;
+        max-height: 96vh;
+    }
+
+    #modal-cadastro-produto .modal-conteudo {
+        padding: 12px;
+    }
+
+    #modal-cadastro-produto .grupo-identificacao {
+        grid-template-columns: 1fr;
+    }
+
+    #modal-cadastro-produto .layout-inferior {
+        grid-template-columns: 1fr;
+    }
+
+    #modal-cadastro-produto .layout-conversoes {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    #modal-cadastro-produto .modal-rodape {
+        padding: 14px 16px;
+    }
+}
+
+@media (max-width: 520px) {
+    #modal-cadastro-produto .grupo-aplicacao {
+        grid-template-columns: 1fr;
+    }
+
+    #modal-cadastro-produto .grupo-aplicacoes,
+    #modal-cadastro-produto .grupo-conversoes {
+        padding: 12px;
+    }
+}

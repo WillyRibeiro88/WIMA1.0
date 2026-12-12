@@ -1,0 +1,133 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <title>WIMA - Login</title>
+    <link rel="stylesheet" href="style.css">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+</head>
+
+<body class="body">
+
+<div class="container">
+
+    <div class="content">
+
+        <!-- LOGIN USUÁRIO -->
+        <form class="login-form user-form" id="login-user-form">
+
+            <h2 class="title">Acesso de usuário</h2>
+            <p class="description">Entre com suas credenciais</p>
+
+            <input
+                type="text"
+                name="usuario"
+                id="usuario"
+                placeholder="Usuário"
+                autocomplete="username"
+                required
+            >
+
+            <input
+                type="password"
+                name="senha"
+                id="senha"
+                placeholder="Senha"
+                autocomplete="current-password"
+                required
+            >
+
+            <button class="btn btn-second" type="submit">
+                Acessar
+            </button>
+
+        </form>
+
+        <!-- LOGIN GESTOR -->
+        <form class="login-form manager-form" id="login-manager-form">
+
+            <h2 class="title">Acesso do gestor</h2>
+            <p class="description">Entre com suas credenciais de gestor</p>
+
+            <input
+                type="text"
+                name="usuario"
+                id="usuario-gestor"
+                placeholder="Usuário gestor"
+                autocomplete="username"
+                required
+            >
+
+            <input
+                type="password"
+                name="senha"
+                id="senha-gestor"
+                placeholder="Senha"
+                autocomplete="current-password"
+                required
+            >
+
+            <button class="btn btn-second" type="submit">
+                Acessar gestor
+            </button>
+
+        </form>
+
+        <!-- PAINEL ANIMADO -->
+        <div class="panel">
+
+            <div class="panel-content user-panel">
+                <h2>Bem-vindo!</h2>
+                <p>Precisa acessar como gestor?</p>
+
+                <button class="btn btn-primary" id="manager" type="button">
+                    Acesso gestor
+                </button>
+            </div>
+
+            <div class="panel-content manager-panel">
+                <h2>Olá, gestor!</h2>
+                <p>Deseja voltar ao acesso de usuário?</p>
+
+                <button class="btn btn-primary" id="user" type="button">
+                    Acesso usuário
+                </button>
+            </div>
+
+            <div class="social-media">
+
+                <a href="https://www.facebook.com/" target="_blank">
+                    <i class="fab fa-facebook-f"></i>
+                </a>
+
+                <a href="https://www.instagram.com/" target="_blank">
+                    <i class="fab fa-instagram"></i>
+                </a>
+
+                <a href="https://www.linkedin.com/" target="_blank">
+                    <i class="fab fa-linkedin-in"></i>
+                </a>
+
+                <a href="https://www.whatsapp.com/" target="_blank">
+                    <i class="fab fa-whatsapp"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="java.js"></script>
+
+</body>
+</html>
